@@ -14,22 +14,60 @@ The Distributed API Uptime & Latency Monitor is a full-stack web application tha
 •	Incident & Status Management: Maintains incident history, tracks service recovery, and provides API health reports.
 
 
-# Tech Stack
-Frontend: React
-Backend: Node.js, Express
-Database: add yours
+### **Tech Stack**
 
-# Project Structure
+- **Frontend:** Next.js (React) for building a responsive and interactive monitoring dashboard.
+- **Styling:** Tailwind CSS for modern, responsive UI design.
+- **Data Visualization:** Chart.js / Recharts for uptime statistics and latency time-series graphs.
+- **Backend:** Node.js + Express.js for REST APIs and monitoring services.
+- **Background Workers:** BullMQ / Node-Cron for scheduled API health checks and background tasks.
+- **Cache & Queue:** Redis for job queue management, rate limiting, and temporary status storage.
+- **Database:** PostgreSQL for storing users, API endpoints, monitoring results, and incident history; TimescaleDB extension for time-series latency data.
+- **Authentication:** JWT-based authentication with bcrypt password hashing.
+- **Deployment:** Vercel for frontend and Render for backend, with managed PostgreSQL and Redis hosting.
+
+
+## Project Structure
+
+```
 NexTrace/
-├── client/    # Frontend
-├── server/    # Backend
-├── docs/      # Documentation
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── client/                  # Frontend
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── hooks/
+│   │   ├── services/
+│   │   └── utils/
+│   ├── .env.example
+│   └── package.json
+├── server/                  # Backend
+│   ├── src/
+│   │   ├── config/
+│   │   ├── routes/
+│   │   ├── controllers/
+│   │   ├── services/
+│   │   ├── models/
+│   │   ├── middleware/
+│   │   └── utils/
+│   ├── tests/
+│   ├── .env.example
+│   └── package.json
+├── docs/
+├── .gitignore
+├── docker-compose.yml
+├── LICENSE
 └── README.md
+```
 
 # Getting Started
 # Prerequisites
-Node.js (LTS)
-Git
+• Node.js (LTS)
+• Git
 
 # Installation
 bash
