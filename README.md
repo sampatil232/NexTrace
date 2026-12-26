@@ -6,13 +6,22 @@ A distributed API monitoring platform that tracks uptime, analyzes latency, dete
 
 The Distributed API Uptime & Latency Monitor is a full-stack web application that continuously monitors the availability, response time, and performance of APIs across multiple servers or locations. It provides developers and DevOps teams with a centralized dashboard to track uptime, identify failures, analyze latency trends, view incident history, and receive automated alerts when an API becomes unavailable or performs poorly.
 
-# Features
-•	Distributed API Monitoring: Continuously checks API endpoints from multiple monitoring locations to track availability.
-•	Uptime & Latency Analytics: Measures API uptime, response time, and performance trends through interactive graphs.
-•	Real-Time Failure Detection: Automatically identifies failed requests, slow responses, and unavailable endpoints.
-•	Instant Alerts & Notifications: Sends alerts when APIs experience downtime or exceed configured response-time thresholds.
-•	Incident & Status Management: Maintains incident history, tracks service recovery, and provides API health reports.
+## Features
 
+### 1. Distributed API Monitoring
+Continuously checks API endpoints from multiple monitoring locations to track availability.
+
+### 2. Uptime & Latency Analytics
+Measures API uptime, response time, and performance trends through interactive graphs.
+
+### 3. Real-Time Failure Detection
+Automatically identifies failed requests, slow responses, and unavailable endpoints.
+
+### 4. Instant Alerts & Notifications
+Sends alerts when APIs experience downtime or exceed configured response-time thresholds.
+
+### 5. Incident & Status Management
+Maintains incident history, tracks service recovery, and provides API health reports.
 
 ### **Tech Stack**
 
