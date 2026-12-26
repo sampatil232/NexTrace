@@ -6,7 +6,7 @@ A distributed API monitoring platform that tracks uptime, analyzes latency, dete
 
 The Distributed API Uptime & Latency Monitor is a full-stack web application that continuously monitors the availability, response time, and performance of APIs across multiple servers or locations. It provides developers and DevOps teams with a centralized dashboard to track uptime, identify failures, analyze latency trends, view incident history, and receive automated alerts when an API becomes unavailable or performs poorly.
 
-## Features
+# Features
 
 ### 1. Distributed API Monitoring
 Continuously checks API endpoints from multiple monitoring locations to track availability.
@@ -23,7 +23,7 @@ Sends alerts when APIs experience downtime or exceed configured response-time th
 ### 5. Incident & Status Management
 Maintains incident history, tracks service recovery, and provides API health reports.
 
-### **Tech Stack**
+#**Tech Stack**
 
 - **Frontend:** Next.js (React) for building a responsive and interactive monitoring dashboard.
 - **Styling:** Tailwind CSS for modern, responsive UI design.
@@ -36,7 +36,7 @@ Maintains incident history, tracks service recovery, and provides API health rep
 - **Deployment:** Vercel for frontend and Render for backend, with managed PostgreSQL and Redis hosting.
 
 
-## Project Structure
+# Project Structure
 
 ```
 NexTrace/
